@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaCore | AI Support Assistant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+           background: #f3f5f9;
+           height: 100vh;
+           width: 100%;
+           margin: 0;
+           padding: 0;
+           overflow: hidden;
+       }  
+
+        .app {
+            width: 100%;
+            max-width: none;
+            height: 100vh;
+            min-height: 100vh;
+            background: white;
+            display: flex;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.09);
+            border-radius: 0;
+        }
+
+        .sidebar {
+            width: 260px;
+            background: #14233f;
+            color: white;
+            padding: 28px 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .brand span {
+            color: #54c5d5;
+        }
+
+        .tagline {
+            color: #aebbd0;
+            font-size: 12px;
+            margin-bottom: 45px;
+        }
+
+        .new-chat {
+            background: #263b5e;
+            color: white;
+            border: 1px solid #435777;
+            padding: 13px;
+            border-radius: 8px;
+            text-align: left;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .new-chat:hover {
+            background: #344d74;
+        }
+
+        .sidebar-bottom {
+            margin-top: auto;
+            color: #aebbd0;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .header {
+            height: 75px;
+            border-bottom: 1px solid #edf0f4;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 30px;
+        }
+
+        .header h2 {
+            font-size: 17px;
+            color: #192b49;
+        }
+
+        .status {
+            font-size: 12px;
+            color: #188b68;
+            background: #e8f7f1;
+            padding: 7px 12px;
+            border-radius: 20px;
+        }
+
+        .messages {
+            flex: 1;
+            padding: 30px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .welcome {
+            text-align: center;
+            margin: auto;
+            max-width: 480px;
+            padding: 20px;
+        }
+
+        .welcome-icon {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .welcome h1 {
+            color: #192b49;
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .welcome p {
+            color: #7b8799;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .message {
+            display: flex;
+            gap: 12px;
+            max-width: 85%;
+            align-items: flex-start;
+        }
+
+        .message.user {
+            align-self: flex-end;
+            flex-direction: row-reverse;
+        }
+
+        .avatar {
+            width: 34px;
+            height: 34px;
+            min-width: 34px;
+            border-radius: 50%;
+            background: #e3f5f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .user .avatar {
+            background: #e9edfa;
+        }
+
+        .bubble {
+            background: #f1f4f8;
+            padding: 13px 16px;
+            border-radius: 12px;
+            color: #26364e;
+            font-size: 14px;
+            line-height: 1.7;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+
+        .user .bubble {
+            background: #263e68;
+            color: white;
+        }
+
+        .input-area {
+            padding: 18px 25px 22px;
+            border-top: 1px solid #edf0f4;
+        }
+
+        .input-box {
+            display: flex;
+            align-items: center;
+            border: 1px solid #dce2eb;
+            border-radius: 10px;
+            padding: 7px;
+            background: white;
+        }
+
+        .input-box:focus-within {
+            border-color: #399caf;
+        }
+
+        input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px;
+            font-size: 14px;
+            min-width: 0;
+        }
+
+        .send {
+            background: #1c8da3;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .send:hover {
+            background: #14788b;
+        }
+
+        .send:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+
+        .footer-note {
+            text-align: center;
+            color: #9aa4b2;
+            font-size: 11px;
+            margin-top: 12px;
+        }
+
+        @media (max-width: 650px) {
+            body {
+                padding: 0;
+            }
+
+            .app {
+                height: 100vh;
+                border-radius: 0;
+            }
+
+            .sidebar {
+                display: none;
+            }
+
+            .messages {
+                padding: 18px;
+            }
+
+            .header {
+                padding: 0 18px;
+            }
+
+            .message {
+                max-width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">NEXA<span>CORE</span></div>
+        <div class="tagline">TECHNOLOGIES</div>
+
+        <button class="new-chat" onclick="newChat()">＋ New Conversation</button>
+
+        <div class="sidebar-bottom">
+            <strong>AI Support Assistant</strong><br>
+            Customer Support Portal<br><br>
+            Powered by NexaCore Technologies
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="header">
+            <h2>NexaCore AI Assistant</h2>
+            <div class="status">● Local Assistant</div>
+        </header>
+
+        <section class="messages" id="messages">
+
+            <div class="welcome" id="welcome">
+                <div class="welcome-icon">✦</div>
+                <h1>Welcome to NexaCore</h1>
+                <p>
+                    Hello! I'm your NexaCore AI support assistant.
+                    I can help you with customer services, support tickets,
+                    service information and frequently asked questions.
+                    How can I assist you today?
+                </p>
+            </div>
+
+        </section>
+
+        <div class="input-area">
+            <div class="input-box">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Ask NexaCore something..."
+                    autocomplete="off"
+                >
+                <button class="send" id="sendButton" onclick="sendMessage()">
+                    Send
+                </button>
+            </div>
+
+            <div class="footer-note">
+                NexaCore AI Assistant · Internal Demonstration Prototype
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script>
+    const messages = document.getElementById("messages");
+    const input = document.getElementById("messageInput");
+    const sendButton = document.getElementById("sendButton");
+
+    function addMessage(text, sender) {
+        const welcome = document.getElementById("welcome");
+
+        if (welcome) {
+            welcome.remove();
+        }
+
+        const message = document.createElement("div");
+        message.className = "message " + sender;
+
+        const avatar = document.createElement("div");
+        avatar.className = "avatar";
+        avatar.textContent = sender === "user" ? "👤" : "✦";
+
+        const bubble = document.createElement("div");
+        bubble.className = "bubble";
+        bubble.textContent = text;
+
+        message.appendChild(avatar);
+        message.appendChild(bubble);
+
+        messages.appendChild(message);
+        messages.scrollTop = messages.scrollHeight;
+
+        return message;
+    }
+
+    async function sendMessage() {
+        const question = input.value.trim();
+
+        if (!question || sendButton.disabled) {
+            return;
+        }
+
+        addMessage(question, "user");
+        input.value = "";
+        sendButton.disabled = true;
+        sendButton.textContent = "Sending...";
+
+        const loadingMessage = addMessage("Thinking...", "bot");
+
+        try {
+            const response = await fetch("/chat", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    message: question
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(data.error || "Something went wrong.");
+            }
+
+            loadingMessage.querySelector(".bubble").textContent =
+                data.reply || "No response received.";
+
+        } catch (error) {
+            loadingMessage.querySelector(".bubble").textContent =
+                "Error: " + error.message;
+        } finally {
+            sendButton.disabled = false;
+            sendButton.textContent = "Send";
+            input.focus();
+            messages.scrollTop = messages.scrollHeight;
+        }
+    }
+
+    async function newChat() {
+    try {
+        const response = await fetch("/reset", {
+            method: "POST"
+        });
+
+        if (!response.ok) {
+            throw new Error("Could not reset conversation.");
+        }
+
+        messages.innerHTML = `
+            <div class="welcome" id="welcome">
+                <div class="welcome-icon">✦</div>
+                <h1>Welcome to NexaCore</h1>
+                <p>
+                    Hello! I'm your NexaCore AI support assistant.
+                    How can I assist you today?
+                </p>
+            </div>
+        `;
+
+        input.value = "";
+        input.focus();
+
+    } catch (error) {
+        alert("Unable to start a new conversation: " + error.message);
+    }
+}
+
+    input.addEventListener("keydown", function(event) {
+        if (event.key === "Enter") {
+            sendMessage();
+        }
+    });
+</script>
+
+</body>
+</html>

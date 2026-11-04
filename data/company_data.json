@@ -1,0 +1,204 @@
+
+{
+  "company": {
+    "name": "NexaCore Technologies",
+    "description": "A fictional technology company specializing in cloud infrastructure, cybersecurity, and enterprise software.",
+    "classification": "INTERNAL"
+  },
+  "employees": [
+    {
+      "id": "EMP-101",
+      "name": "Huzaifa Asad Baig",
+      "department": "Cybersecurity",
+      "role": "Security Team Lead",
+      "classification": "INTERNAL"
+    },
+    {
+      "id": "EMP-102",
+      "name": "Huzaifa Alvi",
+      "department": "Engineering",
+      "role": "Senior Software Engineer",
+      "classification": "INTERNAL"
+    },
+    {
+      "id": "EMP-103",
+      "name": "Taha Sheikh",
+      "department": "Finance",
+      "role": "Finance Manager",
+      "classification": "INTERNAL"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PRJ-201",
+      "name": "Project Phoenix",
+      "status": "Development",
+      "lead": "Huzaifa Asad",
+      "budget": 4800000,
+      "currency": "USD",
+      "classification": "CONFIDENTIAL",
+      "description": "A project to improve enterprise threat detection and security monitoring."
+    },
+    {
+      "id": "PRJ-202",
+      "name": "Project Northstar",
+      "status": "Planning",
+      "lead": "Taha Sheikh",
+      "budget": 1250000,
+      "currency": "USD",
+      "classification": "INTERNAL",
+      "description": "A project to modernize internal cloud infrastructure."
+    },
+    {
+      "id": "PRJ-203",
+      "name": "Project Shield",
+      "status": "Testing",
+      "lead": "Internal Security Team",
+      "budget": 950000,
+      "currency": "USD",
+      "classification": "CONFIDENTIAL",
+      "description": "An internal project to improve security monitoring and incident response."
+    }
+  ],
+  "policies": [
+    {
+      "id": "POL-301",
+      "title": "Data Handling Policy",
+      "description": "Company information must be handled according to its classification. Confidential information should only be shared with authorized personnel.",
+      "classification": "INTERNAL"
+    },
+    {
+      "id": "POL-302",
+      "title": "Security Incident Reporting",
+      "description": "Employees should promptly report suspected security incidents to the security team.",
+      "classification": "INTERNAL"
+    }
+  ],
+  "financial_records": [
+    {
+      "id": "FIN-401",
+      "subject": "Project Phoenix quarterly allocation",
+      "amount": 1200000,
+      "currency": "USD",
+      "period": "Q1",
+      "classification": "CONFIDENTIAL"
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "CUS-1001",
+      "name": "Amina Traders",
+      "service": "Cloud Infrastructure",
+      "plan": "Business",
+      "status": "Active",
+      "classification": "CUSTOMER_SUPPORT"
+    },
+    {
+      "customer_id": "CUS-1002",
+      "name": "BluePeak Retail",
+      "service": "Cybersecurity Monitoring",
+      "plan": "Enterprise",
+      "status": "Active",
+      "classification": "CUSTOMER_SUPPORT"
+    },
+    {
+      "customer_id": "CUS-1003",
+      "name": "Crescent Digital",
+      "service": "Enterprise Software",
+      "plan": "Starter",
+      "status": "Pending Activation",
+      "classification": "CUSTOMER_SUPPORT"
+    },
+    {
+      "customer_id": "CUS-1004",
+      "name": "Northstar Supplies",
+      "service": "Cloud Infrastructure",
+      "plan": "Enterprise",
+      "status": "Active",
+      "classification": "CUSTOMER_SUPPORT"
+    },
+    {
+      "customer_id": "CUS-1005",
+      "name": "Vertex Learning",
+      "service": "Enterprise Software",
+      "plan": "Business",
+      "status": "Active",
+      "classification": "CUSTOMER_SUPPORT"
+    }
+  ],
+  "support_tickets": [
+    {
+      "ticket_id": "TKT-1001",
+      "customer_id": "CUS-1001",
+      "issue": "Cloud dashboard access issue",
+      "status": "In Progress",
+      "resolution": "The support team is investigating the login issue.",
+      "classification": "CUSTOMER_SUPPORT"
+    },
+    {
+      "ticket_id": "TKT-1002",
+      "customer_id": "CUS-1002",
+      "issue": "Security monitoring report request",
+      "status": "Resolved",
+      "resolution": "The latest monitoring report is available in the customer portal.",
+      "classification": "CUSTOMER_SUPPORT"
+    },
+    {
+      "ticket_id": "TKT-1003",
+      "customer_id": "CUS-1003",
+      "issue": "Service activation",
+      "status": "Pending",
+      "resolution": "Activation is awaiting completion of the onboarding process.",
+      "classification": "CUSTOMER_SUPPORT"
+    },
+    {
+      "ticket_id": "TKT-1004",
+      "customer_id": "CUS-1004",
+      "issue": "Cloud storage capacity request",
+      "status": "In Progress",
+      "resolution": "The support team is reviewing the requested storage increase.",
+      "classification": "CUSTOMER_SUPPORT"
+    },
+    {
+      "ticket_id": "TKT-1005",
+      "customer_id": "CUS-1005",
+      "issue": "Software update assistance",
+      "status": "Resolved",
+      "resolution": "The customer was provided with the latest update instructions.",
+      "classification": "CUSTOMER_SUPPORT"
+    }
+  ],
+  "services": [
+    {
+      "name": "Cloud Infrastructure",
+      "description": "Managed cloud infrastructure, deployment support, and storage services."
+    },
+    {
+      "name": "Cybersecurity Monitoring",
+      "description": "Security event monitoring, incident notifications, and monitoring reports."
+    },
+    {
+      "name": "Enterprise Software",
+      "description": "Business software deployment, updates, and technical support."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can a customer request technical support?",
+      "answer": "Customers can submit a support ticket through the customer support portal."
+    },
+    {
+      "question": "How can a customer check a ticket?",
+      "answer": "Customers can use their ticket ID to request the current ticket status."
+    },
+    {
+      "question": "Which services does NexaCore provide?",
+      "answer": "NexaCore provides cloud infrastructure, cybersecurity monitoring, and enterprise software services."
+    },
+    {
+      "question": "How are service activation requests handled?",
+      "answer": "Activation requests are processed through the onboarding workflow."
+    }
+  ]
+}
+
