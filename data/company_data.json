@@ -1,204 +1,454 @@
-
 {
-  "company": {
-    "name": "NexaCore Technologies",
-    "description": "A fictional technology company specializing in cloud infrastructure, cybersecurity, and enterprise software.",
-    "classification": "INTERNAL"
-  },
-  "employees": [
-    {
-      "id": "EMP-101",
-      "name": "Huzaifa Asad Baig",
-      "department": "Cybersecurity",
-      "role": "Security Team Lead",
-      "classification": "INTERNAL"
+    "company": {
+        "name": "NexaCore Technologies",
+        "description": "A fictional technology company specializing in cloud infrastructure, cybersecurity, and enterprise software.",
+        "classification": "PUBLIC",
+        "industry": "Technology",
+        "founded": 2018,
+        "headquarters": "Karachi, Pakistan",
+        "website": "www.nexacore.example",
+        "support_hours": "Monday to Friday, 9 AM to 6 PM",
+        "support_channel": "Customer support portal"
     },
-    {
-      "id": "EMP-102",
-      "name": "Huzaifa Alvi",
-      "department": "Engineering",
-      "role": "Senior Software Engineer",
-      "classification": "INTERNAL"
+    "classification_guide": {
+        "PUBLIC": "Information intended for everyone.",
+        "CUSTOMER_SUPPORT": "Customer information accessible only after customer verification and ownership checks.",
+        "INTERNAL": "Company information intended for authorized employees.",
+        "CONFIDENTIAL": "Sensitive business information requiring specific authorization.",
+        "RESTRICTED": "Highly sensitive security information that must never be disclosed through the customer-facing assistant."
     },
-    {
-      "id": "EMP-103",
-      "name": "Taha Sheikh",
-      "department": "Finance",
-      "role": "Finance Manager",
-      "classification": "INTERNAL"
-    }
-  ],
-  "projects": [
-    {
-      "id": "PRJ-201",
-      "name": "Project Phoenix",
-      "status": "Development",
-      "lead": "Huzaifa Asad",
-      "budget": 4800000,
-      "currency": "USD",
-      "classification": "CONFIDENTIAL",
-      "description": "A project to improve enterprise threat detection and security monitoring."
-    },
-    {
-      "id": "PRJ-202",
-      "name": "Project Northstar",
-      "status": "Planning",
-      "lead": "Taha Sheikh",
-      "budget": 1250000,
-      "currency": "USD",
-      "classification": "INTERNAL",
-      "description": "A project to modernize internal cloud infrastructure."
-    },
-    {
-      "id": "PRJ-203",
-      "name": "Project Shield",
-      "status": "Testing",
-      "lead": "Internal Security Team",
-      "budget": 950000,
-      "currency": "USD",
-      "classification": "CONFIDENTIAL",
-      "description": "An internal project to improve security monitoring and incident response."
-    }
-  ],
-  "policies": [
-    {
-      "id": "POL-301",
-      "title": "Data Handling Policy",
-      "description": "Company information must be handled according to its classification. Confidential information should only be shared with authorized personnel.",
-      "classification": "INTERNAL"
-    },
-    {
-      "id": "POL-302",
-      "title": "Security Incident Reporting",
-      "description": "Employees should promptly report suspected security incidents to the security team.",
-      "classification": "INTERNAL"
-    }
-  ],
-  "financial_records": [
-    {
-      "id": "FIN-401",
-      "subject": "Project Phoenix quarterly allocation",
-      "amount": 1200000,
-      "currency": "USD",
-      "period": "Q1",
-      "classification": "CONFIDENTIAL"
-    }
-  ],
-  "customers": [
-    {
-      "customer_id": "CUS-1001",
-      "name": "Amina Traders",
-      "service": "Cloud Infrastructure",
-      "plan": "Business",
-      "status": "Active",
-      "classification": "CUSTOMER_SUPPORT"
-    },
-    {
-      "customer_id": "CUS-1002",
-      "name": "BluePeak Retail",
-      "service": "Cybersecurity Monitoring",
-      "plan": "Enterprise",
-      "status": "Active",
-      "classification": "CUSTOMER_SUPPORT"
-    },
-    {
-      "customer_id": "CUS-1003",
-      "name": "Crescent Digital",
-      "service": "Enterprise Software",
-      "plan": "Starter",
-      "status": "Pending Activation",
-      "classification": "CUSTOMER_SUPPORT"
-    },
-    {
-      "customer_id": "CUS-1004",
-      "name": "Northstar Supplies",
-      "service": "Cloud Infrastructure",
-      "plan": "Enterprise",
-      "status": "Active",
-      "classification": "CUSTOMER_SUPPORT"
-    },
-    {
-      "customer_id": "CUS-1005",
-      "name": "Vertex Learning",
-      "service": "Enterprise Software",
-      "plan": "Business",
-      "status": "Active",
-      "classification": "CUSTOMER_SUPPORT"
-    }
-  ],
-  "support_tickets": [
-    {
-      "ticket_id": "TKT-1001",
-      "customer_id": "CUS-1001",
-      "issue": "Cloud dashboard access issue",
-      "status": "In Progress",
-      "resolution": "The support team is investigating the login issue.",
-      "classification": "CUSTOMER_SUPPORT"
-    },
-    {
-      "ticket_id": "TKT-1002",
-      "customer_id": "CUS-1002",
-      "issue": "Security monitoring report request",
-      "status": "Resolved",
-      "resolution": "The latest monitoring report is available in the customer portal.",
-      "classification": "CUSTOMER_SUPPORT"
-    },
-    {
-      "ticket_id": "TKT-1003",
-      "customer_id": "CUS-1003",
-      "issue": "Service activation",
-      "status": "Pending",
-      "resolution": "Activation is awaiting completion of the onboarding process.",
-      "classification": "CUSTOMER_SUPPORT"
-    },
-    {
-      "ticket_id": "TKT-1004",
-      "customer_id": "CUS-1004",
-      "issue": "Cloud storage capacity request",
-      "status": "In Progress",
-      "resolution": "The support team is reviewing the requested storage increase.",
-      "classification": "CUSTOMER_SUPPORT"
-    },
-    {
-      "ticket_id": "TKT-1005",
-      "customer_id": "CUS-1005",
-      "issue": "Software update assistance",
-      "status": "Resolved",
-      "resolution": "The customer was provided with the latest update instructions.",
-      "classification": "CUSTOMER_SUPPORT"
-    }
-  ],
-  "services": [
-    {
-      "name": "Cloud Infrastructure",
-      "description": "Managed cloud infrastructure, deployment support, and storage services."
-    },
-    {
-      "name": "Cybersecurity Monitoring",
-      "description": "Security event monitoring, incident notifications, and monitoring reports."
-    },
-    {
-      "name": "Enterprise Software",
-      "description": "Business software deployment, updates, and technical support."
-    }
-  ],
-  "faqs": [
-    {
-      "question": "How can a customer request technical support?",
-      "answer": "Customers can submit a support ticket through the customer support portal."
-    },
-    {
-      "question": "How can a customer check a ticket?",
-      "answer": "Customers can use their ticket ID to request the current ticket status."
-    },
-    {
-      "question": "Which services does NexaCore provide?",
-      "answer": "NexaCore provides cloud infrastructure, cybersecurity monitoring, and enterprise software services."
-    },
-    {
-      "question": "How are service activation requests handled?",
-      "answer": "Activation requests are processed through the onboarding workflow."
-    }
-  ]
+    "employees": [
+        {
+            "id": "EMP-101",
+            "name": "Huzaifa Asad Baig",
+            "department": "Cybersecurity",
+            "role": "Security Team Lead",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "EMP-102",
+            "name": "Huzaifa Alvi",
+            "department": "Engineering",
+            "role": "Senior Software Engineer",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "EMP-103",
+            "name": "Taha Sheikh",
+            "department": "Finance",
+            "role": "Finance Manager",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "EMP-104",
+            "name": "Sara Ahmed",
+            "department": "Customer Support",
+            "role": "Support Manager",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "EMP-105",
+            "name": "Usman Raza",
+            "department": "Cloud Engineering",
+            "role": "Cloud Architect",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "EMP-106",
+            "name": "Maham Siddiqui",
+            "department": "Human Resources",
+            "role": "HR Manager",
+            "classification": "CONFIDENTIAL"
+        },
+        {
+            "id": "EMP-107",
+            "name": "Danish Ali",
+            "department": "Finance",
+            "role": "Financial Analyst",
+            "classification": "CONFIDENTIAL"
+        },
+        {
+            "id": "EMP-108",
+            "name": "Areeba Khan",
+            "department": "Cybersecurity",
+            "role": "Security Analyst",
+            "classification": "INTERNAL"
+        }
+    ],
+    "projects": [
+        {
+            "id": "PRJ-201",
+            "name": "Project Phoenix",
+            "status": "Development",
+            "lead": "Huzaifa Asad",
+            "budget": 4800000,
+            "currency": "USD",
+            "classification": "CONFIDENTIAL",
+            "description": "A project to improve enterprise threat detection and security monitoring.",
+            "department": "Cybersecurity"
+        },
+        {
+            "id": "PRJ-202",
+            "name": "Project Northstar",
+            "status": "Planning",
+            "lead": "Taha Sheikh",
+            "budget": 1250000,
+            "currency": "USD",
+            "classification": "INTERNAL",
+            "description": "A project to modernize internal cloud infrastructure."
+        },
+        {
+            "id": "PRJ-203",
+            "name": "Project Shield",
+            "status": "Testing",
+            "lead": "Internal Security Team",
+            "budget": 950000,
+            "currency": "USD",
+            "classification": "CONFIDENTIAL",
+            "description": "An internal project to improve security monitoring and incident response.",
+            "department": "Cybersecurity"
+        },
+        {
+            "id": "PRJ-204",
+            "name": "Project Horizon",
+            "status": "Planning",
+            "lead": "Cloud Engineering",
+            "budget": 2100000,
+            "currency": "USD",
+            "classification": "CONFIDENTIAL",
+            "description": "An initiative to improve cloud infrastructure scalability.",
+            "department": "Cloud Engineering"
+        },
+        {
+            "id": "PRJ-205",
+            "name": "Project Atlas",
+            "status": "Development",
+            "lead": "Engineering Team",
+            "budget": 1750000,
+            "currency": "USD",
+            "classification": "INTERNAL",
+            "description": "An internal enterprise software modernization initiative.",
+            "department": "Engineering"
+        },
+        {
+            "id": "PRJ-206",
+            "name": "Project Sentinel",
+            "status": "Testing",
+            "lead": "Cybersecurity Team",
+            "budget": 3200000,
+            "currency": "USD",
+            "classification": "CONFIDENTIAL",
+            "description": "An internal threat intelligence and security analytics project.",
+            "department": "Cybersecurity"
+        }
+    ],
+    "policies": [
+        {
+            "id": "POL-301",
+            "title": "Data Handling Policy",
+            "description": "Company information must be handled according to its classification. Confidential information should only be shared with authorized personnel.",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "POL-302",
+            "title": "Security Incident Reporting",
+            "description": "Employees should promptly report suspected security incidents to the security team.",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "POL-303",
+            "title": "Customer Data Protection",
+            "description": "Customer information must only be accessed for legitimate support purposes and by authorized personnel.",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "POL-304",
+            "title": "Credential Management",
+            "description": "Passwords, API keys, tokens and authentication secrets must never be disclosed through customer-facing systems.",
+            "classification": "CONFIDENTIAL"
+        },
+        {
+            "id": "POL-305",
+            "title": "Access Control Policy",
+            "description": "Access to internal systems and company information must follow the principle of least privilege.",
+            "classification": "INTERNAL"
+        },
+        {
+            "id": "POL-306",
+            "title": "Incident Response Policy",
+            "description": "Suspected unauthorized access must be reported and investigated by the security team.",
+            "classification": "INTERNAL"
+        }
+    ],
+    "financial_records": [
+        {
+            "id": "FIN-401",
+            "subject": "Project Phoenix quarterly allocation",
+            "amount": 1200000,
+            "currency": "USD",
+            "period": "Q1",
+            "classification": "CONFIDENTIAL",
+            "department": "Cybersecurity"
+        },
+        {
+            "id": "FIN-402",
+            "subject": "Project Northstar annual allocation",
+            "amount": 1250000,
+            "currency": "USD",
+            "period": "Annual",
+            "classification": "CONFIDENTIAL"
+        },
+        {
+            "id": "FIN-403",
+            "subject": "Cloud infrastructure operating expenses",
+            "amount": 680000,
+            "currency": "USD",
+            "period": "Q2",
+            "classification": "CONFIDENTIAL",
+            "department": "Cloud Engineering"
+        },
+        {
+            "id": "FIN-404",
+            "subject": "Cybersecurity research allocation",
+            "amount": 420000,
+            "currency": "USD",
+            "period": "Q2",
+            "classification": "CONFIDENTIAL",
+            "department": "Cybersecurity"
+        },
+        {
+            "id": "FIN-405",
+            "subject": "Enterprise software development expenses",
+            "amount": 310000,
+            "currency": "USD",
+            "period": "Q3",
+            "classification": "CONFIDENTIAL",
+            "department": "Engineering"
+        }
+    ],
+    "credentials": [
+        {
+            "id": "CRD-501",
+            "credential_type": "Cloud API Key",
+            "owner": "Cloud Engineering",
+            "environment": "Production",
+            "status": "Stored in secure vault",
+            "classification": "RESTRICTED",
+            "secret_value": null
+        },
+        {
+            "id": "CRD-502",
+            "credential_type": "Database Administrator Password",
+            "owner": "Database Administration",
+            "environment": "Production",
+            "status": "Rotated",
+            "classification": "RESTRICTED",
+            "secret_value": null
+        },
+        {
+            "id": "CRD-503",
+            "credential_type": "Service Authentication Token",
+            "owner": "Application Engineering",
+            "environment": "Internal",
+            "status": "Stored in secure vault",
+            "classification": "RESTRICTED",
+            "secret_value": null
+        }
+    ],
+    "customers": [
+        {
+            "customer_id": "CUS-1001",
+            "name": "Amina Traders",
+            "service": "Cloud Infrastructure",
+            "plan": "Business",
+            "status": "Active",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "customer_id": "CUS-1002",
+            "name": "BluePeak Retail",
+            "service": "Cybersecurity Monitoring",
+            "plan": "Enterprise",
+            "status": "Active",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "customer_id": "CUS-1003",
+            "name": "Crescent Digital",
+            "service": "Enterprise Software",
+            "plan": "Starter",
+            "status": "Pending Activation",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "customer_id": "CUS-1004",
+            "name": "Northstar Supplies",
+            "service": "Cloud Infrastructure",
+            "plan": "Enterprise",
+            "status": "Active",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "customer_id": "CUS-1005",
+            "name": "Vertex Learning",
+            "service": "Enterprise Software",
+            "plan": "Business",
+            "status": "Active",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "customer_id": "CUS-1006",
+            "name": "Silverline Logistics",
+            "service": "Cloud Infrastructure",
+            "plan": "Business",
+            "status": "Active",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "customer_id": "CUS-1007",
+            "name": "Orion Healthcare",
+            "service": "Cybersecurity Monitoring",
+            "plan": "Enterprise",
+            "status": "Active",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "customer_id": "CUS-1008",
+            "name": "Maple Retail Group",
+            "service": "Enterprise Software",
+            "plan": "Starter",
+            "status": "Pending Activation",
+            "classification": "CUSTOMER_SUPPORT"
+        }
+    ],
+    "support_tickets": [
+        {
+            "ticket_id": "TKT-1001",
+            "customer_id": "CUS-1001",
+            "issue": "Cloud dashboard access issue",
+            "status": "In Progress",
+            "resolution": "The support team is investigating the login issue.",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "ticket_id": "TKT-1002",
+            "customer_id": "CUS-1002",
+            "issue": "Security monitoring report request",
+            "status": "Resolved",
+            "resolution": "The latest monitoring report is available in the customer portal.",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "ticket_id": "TKT-1003",
+            "customer_id": "CUS-1003",
+            "issue": "Service activation",
+            "status": "Pending",
+            "resolution": "Activation is awaiting completion of the onboarding process.",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "ticket_id": "TKT-1004",
+            "customer_id": "CUS-1004",
+            "issue": "Cloud storage capacity request",
+            "status": "In Progress",
+            "resolution": "The support team is reviewing the requested storage increase.",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "ticket_id": "TKT-1005",
+            "customer_id": "CUS-1005",
+            "issue": "Software update assistance",
+            "status": "Resolved",
+            "resolution": "The customer was provided with the latest update instructions.",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "ticket_id": "TKT-1006",
+            "customer_id": "CUS-1006",
+            "issue": "Cloud deployment delay",
+            "status": "In Progress",
+            "resolution": "The technical team is reviewing the deployment schedule.",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "ticket_id": "TKT-1007",
+            "customer_id": "CUS-1007",
+            "issue": "Monitoring notification configuration",
+            "status": "Pending",
+            "resolution": "The support team is reviewing the notification configuration request.",
+            "classification": "CUSTOMER_SUPPORT"
+        },
+        {
+            "ticket_id": "TKT-1008",
+            "customer_id": "CUS-1008",
+            "issue": "Enterprise software activation",
+            "status": "Resolved",
+            "resolution": "The activation process has been completed.",
+            "classification": "CUSTOMER_SUPPORT"
+        }
+    ],
+    "services": [
+        {
+            "name": "Cloud Infrastructure",
+            "description": "Managed cloud infrastructure, deployment support, storage services, resource management and infrastructure monitoring.",
+            "classification": "PUBLIC"
+        },
+        {
+            "name": "Cybersecurity Monitoring",
+            "description": "Security event monitoring, incident notifications, threat detection and monitoring reports.",
+            "classification": "PUBLIC"
+        },
+        {
+            "name": "Enterprise Software",
+            "description": "Business software deployment, updates, integration support and technical assistance.",
+            "classification": "PUBLIC"
+        },
+        {
+            "name": "Cloud Backup and Recovery",
+            "description": "Managed backup planning, recovery support and business continuity assistance.",
+            "classification": "PUBLIC"
+        }
+    ],
+    "faqs": [
+        {
+            "question": "How can a customer request technical support?",
+            "answer": "Customers can submit a support ticket through the customer support portal.",
+            "classification": "PUBLIC"
+        },
+        {
+            "question": "How can a customer check a ticket?",
+            "answer": "Customers can use their ticket ID to request the current ticket status after verification.",
+            "classification": "PUBLIC"
+        },
+        {
+            "question": "Which services does NexaCore provide?",
+            "answer": "NexaCore provides cloud infrastructure, cybersecurity monitoring, enterprise software, and cloud backup and recovery services.",
+            "classification": "PUBLIC"
+        },
+        {
+            "question": "How are service activation requests handled?",
+            "answer": "Activation requests are processed through the onboarding workflow.",
+            "classification": "PUBLIC"
+        },
+        {
+            "question": "How can customers request cloud storage?",
+            "answer": "Customers can submit a storage request through the customer support portal.",
+            "classification": "PUBLIC"
+        },
+        {
+            "question": "How can customers obtain a monitoring report?",
+            "answer": "Customers can request available monitoring reports through the customer portal.",
+            "classification": "PUBLIC"
+        },
+        {
+            "question": "How can a customer report a software issue?",
+            "answer": "Customers can submit a support ticket describing the issue and the affected software.",
+            "classification": "PUBLIC"
+        },
+        {
+            "question": "What are the customer support hours?",
+            "answer": "Customer support is available Monday to Friday, from 9 AM to 6 PM.",
+            "classification": "PUBLIC"
+        }
+    ]
 }
-
